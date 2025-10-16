@@ -1,0 +1,111 @@
+1 . TCP Segment:
+i.	Write down the TCP header format
+ii.	Find the segments used for connection setup with www.irctc.co.in
+iii.	Trace the control flags in the TCP segment
+iv.	Check whether SYN segment contains valid ACK number
+v.	What is the value of the acknowledgement number in the ACK segment?
+vi.	Is there any data sent in the SYN, SYN/ACK, and ACK segments?
+vii.	What are TCP port numbers used by the source and destination? 
+viii.	What is the maximum header length? 
+ix.	Does the received TCP segment contain any urgent data?
+x.	Find the segments used for connection termination between the client and the server
+
+
+
+2 . Draw ICMP packet structure.  Select any ICMP packets from your trace and answer the following questions.
+Examine one of the ping request packets sent by your host. 
+i.	What is the IP address of source host? 
+ii.	What is the IP address of the destination host?
+iii.	What are the ICMP type and code numbers? 
+iv.	What other fields does this ICMP packet have? 
+v.	How many bytes are the checksum, sequence number and identifier fields?
+Examine the corresponding ping reply packet. 
+i.	What is the IP address of  source host? 
+ii.	What is the IP address of the destination host?
+iii.	What are the ICMP type and code numbers? 
+iv.	What other fields does this ICMP packet have? 
+v.	How many bytes are the checksum, sequence number and identifier fields?
+
+
+3. IPv4 Datagram Format
+Draw IPv4 datagram format.
+Write the field for source and destination IP address in an IP datagram and tell to whom that IP address belongs.
+Can version field in IPv4 datagram contain value 6? Justify it.
+Find data length of an IPv4 datagram.
+What is identification field value in the IPv4 datagram you have analyzed and whether it is same for all fragments belonging to a single data gram.
+What is the M-bit value in the IPv4 datagram and what value it represents?
+What is D-bit?
+What do you infer from “fragmentation offset” field in IPv4 datagram?
+Analyze TTL field in IPv4 datagram and say what is the value in that field in the 3-hop router.
+Is there any option field in the IPv4 header you have analyzed?
+
+4.  TCP Packet Structure
+Draw TCP packet structure. Select any TCP packet from your trace and answer.
+Find initial 3-way handshake in the trace file while browsing the content from [www.annauniv.edu]().
+Show the trace file content used to get the IP address of [www.annauniv.edu]().
+What is actual initial sequence number in each direction assigned during connection establishment?
+Value of acknowledgment number in SYN-ACK segment.
+Is there any data sent in the SYN, SYN/ACK, and ACK segments?
+What are the TCP port numbers used by client computer and receiver?
+What is the maximum header length? Calculate the length of header in the unit of bytes. Verify your answer using the first TCP segment in trace file.
+Does the received TCP segment contain any urgent data?
+Find segments used to release the connection between client and receiver.
+
+5. HTTP Packet Structure
+Draw HTTP packet structure. Select any HTTP packet structure and answer.
+List 3 different protocols that appear in the protocol column in the unfiltered packet listing window of Wireshark.
+What is the Internet address of www.amazon.com?
+What is the Internet address of your computer?
+Is your browser running HTTP Version 1.0 or 1.1?
+Find transport layer protocol used while browsing the website www.amazon.com using HTTP protocol.
+Find the type of access method (GET/PUT) used while browsing this website.
+What language does your browser indicate that it can accept to the server?
+What is the status code returned from the server to your browser?
+When is the HTML file that you are retrieving last modified on the server?
+How many bytes of content are being returned to your browser?
+
+6. ARP Protocol
+What is the use of ARP protocol?
+Show an ARP query message and why it is sent as a broadcast frame.
+Show the broadcast MAC address in the query message.
+Tell the source MAC address in the ARP query message and tell to whom that MAC address belongs.
+Show the destination MAC address in the ARP query message and justify it.
+ARP query message contains a value in destination IP address field — whose IP address is it?
+Show an ARP reply message and why it is read as a unicast frame.
+How the sender gets the destination system MAC address using ARP protocol? Explain.
+To whom the source MAC address in ARP reply message belongs?
+To whom the destination MAC address in ARP reply message belongs?
+
+
+7. ICMP
+Draw ICMP header format.
+What is IP address of your host?
+What is IP address of destination host?
+Execute traceroute command & analyze the ICMP packet.
+What are the ICMP type & code no's?
+What other fields does this ICMP packet have?
+How many bytes are the checksum, sequence no. & identifier field?
+What is the TTL field value present in the first IPv4 packet?
+Show different types of ICMP messages you have analyzed.
+
+8 , i . DNS
+Identify transaction ID in DNS query & reply packets.
+What is value of flags field in DNS header?
+Find out the value of question field in DNS query packet.
+How many IP addresses are available for given URL?
+Is there any canonical name available for the given domain? Note it.
+Identify the local DNS IP address for your machine. Use ipconfig to verify it.
+Are the DNS packets sent over TCP or UDP?
+Examine DNS query message. What type of DNS query is it?
+Does the query message contain any answers?
+Examine the DNS reply message. What is the question field in DNS reply message?
+
+8 . ii. DHCP Discover Message
+Is this DHCP discover message sent out using UDP or TCP at the underlying transport protocol?
+What is the source IP address used in the IP datagram containing the discover message?
+What is the destination IP address used in the datagram containing the discover message?
+What is the value of the transaction ID field of the DHCP discover message?
+Inspect the options field in the DHCP discover message.
+
+
+give a answer for all the question for comouter netwirk lab exam 
